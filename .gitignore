@@ -1,0 +1,8 @@
+# Build outputs (keep only released WASM artifacts)
+build/*
+!build/unrar.js
+!build/unrar.wasm
+
+# OS / editor noise
+.DS_Store
+*.swp
